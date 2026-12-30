@@ -1,0 +1,10 @@
+[
+  "tests/test_eval_readonly.py::test_fingerprint_stable_across_revisions",
+  "tests/test_eval_readonly.py::test_graph_revision_runs_unpublished",
+  "tests/test_eval_readonly.py::test_publish_and_import_blocked",
+  "tests/test_eval_readonly.py::test_script_revision_runs_unpublished",
+  "tests/test_graph_edit_revision.py::test_graph_edit_requires_opt_in",
+  "tests/test_graph_edit_revision.py::test_graph_edit_runs_without_publishing",
+  "tests/test_graph_edit_revision.py::test_real_style_policy_rejects_graph_edit",
+  "tests/test_graph_edit_revision.py::test_real_style_policy_with_shim_runs_graph_edit"
+]
