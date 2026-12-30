@@ -1,4 +1,4 @@
-# VGPM-Bench-Runtime
+# AgentGenome-VGPM-Bench
 
 Execution runtime and Pi-agent extension snapshot used for the execution-bound evaluations in **VGPM-Bench**:
 
@@ -21,7 +21,7 @@ This repository provides a clean snapshot of the MIT-licensed **AgentGenome / Gr
 ## Repository Structure
 
 ```text
-VGPM-Bench-Runtime/
+AgentGenome-VGPM-Bench/
 ├── agentgenome/      # Workflow registry, revision engine, local service & capture modules
 ├── core/             # GraphTree execution engine, checkpoints, artifacts & ledger
 ├── builder/          # Declarative YAML workflow compiler and fingerprinting
